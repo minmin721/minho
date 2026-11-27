@@ -43,12 +43,4 @@
   - PostGIS 공간 스키마 설계 — `geography(Point, 4326)` 기반 위치 컬럼 DDL 작성
   - Wear OS 워치 → 백엔드 심박·위치 데이터 전송 및 DB 저장
 
-## Certifications
-
-- **측량및지형공간정보기사** — Engineer Surveying and Geospatial Information
-- **ADsP** — 데이터분석 준전문가 (Advanced Data Analytics Semi-Professional)
-- **한국사능력검정시험 1급** — Korean History Proficiency Test, Level 1
-
----
-
 <sub>이 저장소는 GitHub 프로필 README입니다. · This repository powers my GitHub profile README.</sub>
